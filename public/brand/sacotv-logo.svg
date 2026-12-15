@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="64" viewBox="0 0 250 64">
+  <g>
+  <rect width="64" height="64" rx="12" fill="#5a2a82"/>
+  <path d="M44 22c-2-4-6-6-12-6-6 0-11 3-11 8 0 5 4 6 11 8 7 2 11 3 11 8 0 5-5 8-11 8-6 0-11-2-13-6" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M43 40l9 6-9 6z" fill="#9fd356"/></g>
+  <text x="76" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#1b2422">Saco<tspan fill="#5f8f1f">TV</tspan></text>
+</svg>

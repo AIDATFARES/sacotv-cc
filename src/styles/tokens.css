@@ -1,0 +1,54 @@
+/* SacoTV design tokens: cool off-white page, deep purple main + lime accent, soft 3-8px corners */
+:root {
+  --bg: #f4f6f5;
+  --bg-2: #e7ebea;
+  --bg-3: #dde3e1;
+  --panel: #ffffff;
+  --panel-2: #ffffff;
+  --surface: rgba(255, 255, 255, 0.8);
+  --surface-2: rgba(255, 255, 255, 0.9);
+  --border: rgba(27, 36, 34, 0.13);
+  --border-strong: rgba(27, 36, 34, 0.26);
+
+  --text: #1b2422;
+  --text-2: #364240;
+  --muted: #55625f;
+
+  --c1: #5a2a82;        /* deep purple */
+  --c1-deep: #4a2070;
+  --c2: #9fd356;        /* lime */
+  --c3: #5a2a82;
+  --c3-soft: #e9dff3;
+  --ink: #1b2a08;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #b3261e;
+  --warn: #8a5a00;
+
+  --grad: #5a2a82;
+  --grad-warm: #9fd356;
+  --grad-text: linear-gradient(#5a2a82, #5a2a82);
+  --shadow: 0 10px 28px -18px rgba(27, 36, 34, 0.35);
+  --glow: none;
+  --lift: 0 10px 24px -14px rgba(27, 36, 34, 0.3);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 4px;
+  --r: 6px;
+  --r-lg: 8px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: light;
+}
